@@ -1,1 +1,1 @@
-Welcome to the nanos-vzombies wiki!
+# [Setup](https://github.com/vugi99/nanos-vzombies/wiki/Setup)
