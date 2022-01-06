@@ -1,2 +1,1 @@
 - Ground spawn animation being reset when a zombie get out of the ground
-- Bot being locked in the same rotation
