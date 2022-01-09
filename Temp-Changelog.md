@@ -31,6 +31,7 @@
 - New zombie health formula
 - New zombies number at each wave formula
 - Waves zombies left text
+- Other minor changes
 
 Working
 - BOTS
