@@ -5,6 +5,13 @@
 ### VZ_WaveStarted(wave_nb)
 * wave_nb : the wave number that started
 
+### VZ_DoorOpened(char, door_id)
+* char : the character that opened the door
+* door_id : the door_id that was opened (MAP_DOORS[door_id])
+
+### VZ_RoomUnlocked(id)
+* id : the room id that was unlocked
+
 ### VZ_PowerupGrabbed(char, Powerup_ID, Powerup_Name)
 * char : The character who grabbed it
 * Powerup_ID : the unique powerup id in this game
