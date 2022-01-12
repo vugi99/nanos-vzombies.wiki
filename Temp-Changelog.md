@@ -31,10 +31,12 @@
 - New zombie health formula
 - New zombies number at each wave formula
 - Waves zombies left text
+- Players names on characters head
+- BOTS
+- New UI images (not from me)
+- Dev Mode Improvents
 - Other minor changes
 
 Working
-- BOTS
-- New UI images (not from me)
 - Started VZ Events
 - Started External API
