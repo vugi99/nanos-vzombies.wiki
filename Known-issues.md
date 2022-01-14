@@ -2,4 +2,5 @@
 - UI Animations frozen
 
 ### v1.0.0
-- Ground spawn animation being reset when a zombie get out of the ground
+- Ground spawn animation not being played
+- Bots reaching a target when far ?
