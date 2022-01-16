@@ -1,3 +1,9 @@
 ### SpawnPerk(perk_name, location, rotation)
 * perk_name : the perk name (key of PERKS_CONFIG)
 #### Returns the StaticMesh (Destroyed when the game is finished)
+
+### RoundFinished(reset_all, restart_game, ply_left) - Advanced, be careful
+* reset_all : reset the game
+* restart_game : restart the game
+* ply_left : the player who left if there is one
+#### Returns nil
