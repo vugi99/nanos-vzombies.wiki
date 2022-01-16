@@ -7,3 +7,13 @@
 * restart_game : restart the game
 * ply_left : the player who left if there is one
 #### Returns nil
+
+### Buy(ply, price)
+* ply : the player that purchase
+* price : for the price
+#### Returns true on success
+
+### AddMoney(ply, added)
+* ply : the player to add money to
+* added : added money
+#### Returns true on success
