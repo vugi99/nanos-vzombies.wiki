@@ -2,3 +2,5 @@
 # [Making maps for this gamemode](https://github.com/vugi99/vzombiesMapping)
 # [Known Issues](https://github.com/vugi99/nanos-vzombies/wiki/Known-issues)
 # [Server Events](https://github.com/vugi99/nanos-vzombies/wiki/Server-events)
+# [Server Functions](https://github.com/vugi99/nanos-vzombies/wiki/Server-functions)
+# [Shared Functions](https://github.com/vugi99/nanos-vzombies/wiki/Shared-functions)
