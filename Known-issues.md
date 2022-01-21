@@ -4,4 +4,4 @@
 
 ### v1.0.0
 - Ground spawn animation not being played
-- Bots reaching a target when far ?
+- Bots reaching a weird target sometimes (on zm-spiral) ?
