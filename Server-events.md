@@ -22,3 +22,6 @@
 
 ### VZ_CharacterDown(char)
 * char : The character who is now down
+
+### VZ_PlayerLeft(ply) - Called after VZ Logic
+* ply : The player who left
