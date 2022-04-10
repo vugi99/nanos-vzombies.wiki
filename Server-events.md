@@ -18,4 +18,7 @@
 ### VZ_PowerupGrabbed(char, Powerup_ID, Powerup_Name)
 * char : The character who grabbed it
 * Powerup_ID : the unique powerup id in this game
-* Powerup_Name : 
+* Powerup_Name : the powerup name
+
+### VZ_CharacterDown(char)
+* char : The character who is now down
