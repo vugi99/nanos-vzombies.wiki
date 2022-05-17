@@ -32,3 +32,7 @@
 ### VZ_PlayerCharacterSpawned(ply, char)
 * ply : the player that possess the character
 * char : the character that was spawned
+
+### VZ_PlayerJoined(ply, waittostart)
+* ply : the player that joined (not a bot)
+* waittostart : if more players are waited to start the game (most likely because it's waiting for all players to initialize on package reload)
