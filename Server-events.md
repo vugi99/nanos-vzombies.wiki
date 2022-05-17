@@ -25,3 +25,6 @@
 
 ### VZ_PlayerLeft(ply) - Called after VZ Logic
 * ply : The player who left
+
+### VZ_ZombieSpawned(char) - Called at the end of the zombie spawn function
+* char : The character
