@@ -29,8 +29,7 @@
 ### VZ_ZombieSpawned(char) - Called at the end of the zombie spawn function
 * char : The character
 
-### VZ_PlayerCharacterSpawned(ply, char)
-* ply : the player that possess the character
+### VZ_PlayerCharacterSpawned(char)
 * char : the character that was spawned
 
 ### VZ_PlayerJoined(ply, waittostart)
