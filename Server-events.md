@@ -35,3 +35,7 @@
 ### VZ_PlayerJoined(ply, waittostart)
 * ply : the player that joined (not a bot)
 * waittostart : if more players are waited to start the game (most likely because it's waiting for all players to initialize on package reload)
+
+### VZ_ZombieKill_InstaKill(char, damage, bone, dtype, from_direction, instigator, causer) - Called before the zombie gets killed during instakill
+* wiki
+* Note that instagator will be "BOT" if it is a bot as i can't pass classes for now
