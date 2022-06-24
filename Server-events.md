@@ -39,3 +39,7 @@
 ### VZ_ZombieKill_InstaKill(char, damage, bone, dtype, from_direction, instigator, causer) - Called before the zombie gets killed during instakill
 * wiki
 * Note that instagator will be "BOT" if it is a bot as i can't pass classes for now
+
+### VZ_EquippedInventorySlot(char, slot)
+* char : the character that equipped the slot
+* slot : the slot id equipped
