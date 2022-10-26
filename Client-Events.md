@@ -1,1 +1,1 @@
-### CLIENT_VZOMBIES_GAMEMODE_LOADED() - Called after clientside gamemode loaded
+### VZOMBIES_CLIENT_GAMEMODE_LOADED() - Called after clientside gamemode loaded
