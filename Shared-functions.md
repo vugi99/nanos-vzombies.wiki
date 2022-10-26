@@ -14,6 +14,8 @@
 ### VZ_GetFeatureValue(feature_name, key)
 * feature_name : the feature (config file) ex : MysteryBox
 * key : the feature key : ex : can_interact
+#### Returns the value
 
 ### VZ_GetGamemodeConfigValue(key)
 * key : The config key in the selected gamemode (sub modes config)
+#### Returns the value
