@@ -1,0 +1,1 @@
+### CLIENT_VZOMBIES_GAMEMODE_LOADED() - Called when the clientside of the gamemode loads
