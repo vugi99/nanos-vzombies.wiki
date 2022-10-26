@@ -23,3 +23,6 @@
 
 ### EnableRoomSpawns(id)
 * id : Number of the room
+
+### RespawnEnemy(enemy)
+* enemy : Enemy character
