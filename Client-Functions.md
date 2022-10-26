@@ -1,3 +1,8 @@
 ### ResetInteractState() - Resets Interact values and screen text
 
 ### RegisterInteractAction(InteractType, CheckNoPower, event_name, check_valid) - Will call a RemoteEvent if Checks are passed (Need to set the good InteractType too)
+
+### VZ_SetInteractingThing(InteractType, InteractThing, text) - Don't forget to ResetInteractState after that !
+* InteractType : Used to use the good registered InteractAction
+* InteractThing : Passed serverside with InteractAction
+* text : Text displayed on screen
