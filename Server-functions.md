@@ -17,3 +17,9 @@
 * ply : the player to add money to
 * added : added money
 #### Returns true on success
+
+### DisableRoomSpawns(id)
+* id : Number of the room
+
+### EnableRoomSpawns(id)
+* id : Number of the room
