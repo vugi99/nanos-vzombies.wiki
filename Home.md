@@ -5,3 +5,4 @@
 # [Server Functions](https://github.com/vugi99/nanos-vzombies/wiki/Server-functions)
 # [Shared Functions](https://github.com/vugi99/nanos-vzombies/wiki/Shared-functions)
 # [Client Functions](https://github.com/vugi99/nanos-vzombies/wiki/Client-functions)
+# [Client Events](https://github.com/vugi99/nanos-vzombies/wiki/Client-events)
