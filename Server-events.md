@@ -5,6 +5,9 @@
 ### VZ_GameEnded(restart_game)
 * restart_game : does the game can be restarted at this time
 
+### VZ_GameEnding(restart_game)
+* restart_game : does the game can be restarted at this time
+
 ### VZ_WaveStarted(wave_nb)
 * wave_nb : the wave number that started
 
