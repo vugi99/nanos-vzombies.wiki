@@ -19,3 +19,7 @@
 ### VZ_GetGamemodeConfigValue(key)
 * key : The config key in the selected gamemode (sub modes config)
 #### Returns the value
+
+### VZ_IsAdmin(ply)
+* ply : player to check
+#### Returns true if admin
