@@ -6,3 +6,4 @@
 # [Shared Functions](https://github.com/vugi99/nanos-vzombies/wiki/Shared-functions)
 # [Client Functions](https://github.com/vugi99/nanos-vzombies/wiki/Client-functions)
 # [Client Events](https://github.com/vugi99/nanos-vzombies/wiki/Client-events)
+# [Client Frame System](https://github.com/vugi99/nanos-vzombies/wiki/ClientSide-Frame-System)
