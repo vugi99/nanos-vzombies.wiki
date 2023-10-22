@@ -13,9 +13,10 @@
 * price : for the price
 #### Returns true on success
 
-### AddMoney(ply, added)
+### AddMoney(ply, added, only_money)
 * ply : the player to add money to
 * added : added money
+* only_money : if it prevents adding xp or score
 #### Returns true on success
 
 ### DisableRoomSpawns(id)
