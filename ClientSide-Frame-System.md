@@ -52,3 +52,6 @@
 * image : image path (nanos path / relative path from the webui)
 * width : css width as a string ex : 50%
 * height : css height as a string
+
+### AddTabEmptySpace(frame_id, tab_id, height, bottom_disabled)
+* bottom_disabled : does the bottom border is disabled ?
