@@ -45,7 +45,7 @@
 ### AddTabButton(frame_id, tab_id, item_name, func, button_text)
 * func : function() end
 
-### AddTabText(frame_id, tab_id, text, bottom_disabled)
+### AddTabText(frame_id, tab_id, text, bottom_disabled?)
 * bottom_disabled : does the bottom border is disabled ?
 
 ### AddTabImage(frame_id, tab_id, image, width, height)
@@ -53,5 +53,6 @@
 * width : css width as a string ex : 50%
 * height : css height as a string
 
-### AddTabEmptySpace(frame_id, tab_id, height, bottom_disabled)
+### AddTabEmptySpace(frame_id, tab_id, height?, bottom_disabled?)
+* height : height of the space (default: 35)
 * bottom_disabled : does the bottom border is disabled ?
