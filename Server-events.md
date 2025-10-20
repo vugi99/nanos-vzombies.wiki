@@ -37,8 +37,15 @@
 ### VZ_EnemySpawned(char) - Called at the end of the zombie spawn function
 * char : The character
 
-### VZ_EnemyDied(char)
+### VZ_EnemyDied(char, last_damage_taken, last_bone_damage, damage_type_reason, hit_from_direction, instigator, causer, ...)
 * char : The still valid character
+* last_damage_taken
+* last_bone_damage
+* damage_type_reason
+* hit_from_direction
+* instigator
+* causer
+* ... : other Death event parameters (if any)
 
 ### VZ_PlayerCharacterSpawned(char)
 * char : the character that was spawned
