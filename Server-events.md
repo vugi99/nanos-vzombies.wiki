@@ -37,6 +37,9 @@
 ### VZ_EnemySpawned(char) - Called at the end of the zombie spawn function
 * char : The character
 
+### VZ_EnemyDied(char)
+* char : The still valid character
+
 ### VZ_PlayerCharacterSpawned(char)
 * char : the character that was spawned
 
