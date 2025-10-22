@@ -8,6 +8,12 @@
 * ply_left : the player who left if there is one
 #### Returns nil
 
+### CheckRoundFinished(reset_all, restart_game, ply_left) - Checks if the round finished then calls RoundFinished
+* reset_all : reset the game
+* restart_game : restart the game
+* ply_left : the player who left if there is one
+#### Returns true when RoundFinished called
+
 ### Buy(ply, price)
 * ply : the player that purchase
 * price : for the price
