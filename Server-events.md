@@ -65,8 +65,8 @@
 * char : the character that equipped the slot
 * slot : the slot id equipped
 
-### VZ_CheckGameReset() - First called in VZ_Check* events, Return true to reset the game, don't restart a game yet
+### VZ_CheckGameReset() - First called in VZ_Check* events, Return false to reset the game, don't restart a game yet
 
-### VZ_CheckGameRestart() - Second called in VZ_Check* events, Return true to restart the game
+### VZ_CheckGameRestart() - Second called in VZ_Check* events, Return false to restart the game
 
-### VZ_CheckWaveFinished() - Third called in VZ_Check* events, Return true to finish the wave
+### VZ_CheckWaveFinished() - Third called in VZ_Check* events, Return false to finish the wave
