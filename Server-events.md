@@ -67,3 +67,5 @@
 ### VZ_CheckGameRestart() - Second called in VZ_Check* events, Return false to restart the game
 
 ### VZ_CheckWaveFinished() - Third called in VZ_Check* events, Return false to finish the wave
+
+### VZ_CanAddWeaponToInventory(char, weapon_name, ammo_bag, equip, ammo_clip, pap, pap_repack_effect) - Return false to prevent weapon to be added in Inventory
