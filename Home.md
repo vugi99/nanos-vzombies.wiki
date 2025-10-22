@@ -3,6 +3,7 @@
 # [Known Issues](https://github.com/vugi99/nanos-vzombies/wiki/Known-issues)
 # [Server Events](https://github.com/vugi99/nanos-vzombies/wiki/Server-events)
 # [Server Functions](https://github.com/vugi99/nanos-vzombies/wiki/Server-functions)
+# [Shared Events](https://github.com/vugi99/nanos-vzombies/wiki/Shared-events)
 # [Shared Functions](https://github.com/vugi99/nanos-vzombies/wiki/Shared-functions)
 # [Client Functions](https://github.com/vugi99/nanos-vzombies/wiki/Client-functions)
 # [Client Events](https://github.com/vugi99/nanos-vzombies/wiki/Client-events)
