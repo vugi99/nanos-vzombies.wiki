@@ -11,6 +11,9 @@
 ### VZ_WaveStarted(wave_nb)
 * wave_nb : the wave number that started
 
+### VZ_WaveFinished(wave_nb)
+* wave_nb : the wave number that finished
+
 ### VZ_DoorOpened(char, door_id)
 * char : the character that opened the door
 * door_id : the door_id that was opened (MAP_DOORS[door_id])
