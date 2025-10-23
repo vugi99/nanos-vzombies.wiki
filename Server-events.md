@@ -69,3 +69,5 @@
 ### VZ_CheckWaveFinished() - Third called in VZ_Check* events, Return false to finish the wave
 
 ### VZ_CanAddWeaponToInventory(char, weapon_name, ammo_bag, equip, ammo_clip, pap, pap_repack_effect) - Return false to prevent weapon to be added in Inventory
+
+### VZ_CharacterThrowGrenade(char, grenade) - Before throwing a grenade, return false to prevent (it will destroy the grenade)
