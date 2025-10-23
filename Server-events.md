@@ -1,5 +1,7 @@
 ### VZ_PAPUpgradedWeapon()
 
+### VZ_GameStarting()
+
 ### VZ_GameStarted()
 
 ### VZ_GameEnded(restart_game)
