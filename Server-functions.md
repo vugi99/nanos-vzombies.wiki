@@ -34,6 +34,6 @@
 ### RespawnEnemy(enemy)
 * enemy : Enemy character
 
-### SetEnemiesDontTargetCharacter(char, enable) - used to prevent enemies from targetting a specific character
+### SetCharacterNotTargeted(char, enable) - used to prevent enemies from targetting a specific character
 * char : character to enable on
 * enable : enabled or disable
