@@ -3,6 +3,8 @@
 * text : text to display
 * time (default : 5000) : time in ms
 
+### VZ_ShowHowToPlayFrame(show)
+* show : show the how to play frame ?
 
 ## Exposed internal stuff, be careful, see Etrika map scripts for an example.
 ### ResetInteractState() - Resets Interact values and screen text
