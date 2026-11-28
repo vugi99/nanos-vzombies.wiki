@@ -1,4 +1,4 @@
-Wiki was made for VZ 3.0.0, new versions aren't covered by the wiki
+Wiki was made for VZ 3.0.0 with 'some' changes from VZ 3.1.0, new versions aren't covered by the wiki
 
 # [Setup](https://github.com/vugi99/nanos-vzombies/wiki/Setup)
 # [Making maps for this gamemode](https://github.com/vugi99/vzombiesMapping)
